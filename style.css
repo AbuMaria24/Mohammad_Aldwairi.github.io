@@ -25,6 +25,16 @@ h3 {
   margin-top: 25px;
   color: #1a73e8;
 }
+.profile-pic {
+  display: block;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 20px auto;
+  border: 3px solid #e0e0e0;
+}
+
 
 /* Paragraphs */
 p {
