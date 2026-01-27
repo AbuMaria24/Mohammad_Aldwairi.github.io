@@ -80,6 +80,10 @@ a {
   color: #1a73e8;
   text-decoration: none;
 }
+ul {
+  margin-top: 10px;
+}
+
 
 a:hover {
   text-decoration: underline;
