@@ -29,9 +29,6 @@ h1 {
     height: 120px;
   }
 }
-h1, body > p {
-  text-align: center;
-}
 
 
 h2 {
