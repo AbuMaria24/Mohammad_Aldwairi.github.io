@@ -1,4 +1,4 @@
-/* General page styling */
+/* ===== Base layout ===== */
 html {
   background-color: #f4f6f8;
 }
@@ -7,23 +7,62 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   max-width: 900px;
   margin: 40px auto;
-  border-radius: 12px;
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
   padding: 30px 28px;
+
   line-height: 1.6;
   color: #333;
   background-color: #ffffff;
+
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
 }
 
-
-
-/* Headings */
+/* ===== Typography & spacing ===== */
 h1 {
   font-size: 2.5rem;
-  margin-bottom: 0;
-  margin-top: 45px;
+  margin: 0;
 }
 
+h2 {
+  margin-top: 45px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 6px;
+}
+
+h3 {
+  margin-top: 28px;
+  color: #1a73e8;
+}
+
+p {
+  margin: 10px 0 16px;
+}
+
+ul {
+  padding-left: 20px;
+  margin: 10px 0 16px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+strong {
+  color: #000;
+}
+
+/* ===== Links ===== */
+a {
+  color: #1a73e8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Profile picture ===== */
 .profile-pic {
   width: 150px;
   height: 150px;
@@ -41,61 +80,7 @@ h1 {
   }
 }
 
-
-h2 {
-  margin-top: 40px;
-  border-bottom: 2px solid #e0e0e0;
-  padding-bottom: 5px;
-}
-
-h3 {
-  margin-top: 25px;
-  color: #1a73e8;
-  margin-top: 28px;
-}
-
-p a {
-  font-weight: bold;
-   margin-bottom: 16px;
-}
-
-
-
-/* Paragraphs */
-p {
-  margin: 10px 0;
-   margin-bottom: 16px;
-}
-
-/* Lists */
-ul {
-  padding-left: 20px;
-   margin-bottom: 16px;
-}
-
-li {
-  margin-bottom: 6px;
-}
-
-/* Project sections */
-strong {
-  color: #000;
-}
-
-/* Links (future GitHub links) */
-a {
-  color: #1a73e8;
-  text-decoration: none;
-}
-ul {
-  margin-top: 10px;
-   margin-bottom: 16px;
-}
-
-
-a:hover {
-  text-decoration: underline;
-}
+/* ===== Resume button ===== */
 .resume-button {
   text-align: center;
   margin: 20px 0 30px;
@@ -106,12 +91,11 @@ a:hover {
   padding: 12px 20px;
   background-color: #1a73e8;
   color: #ffffff;
-  text-decoration: none;
   border-radius: 6px;
   font-weight: bold;
 }
 
 .resume-button a:hover {
   background-color: #1558b0;
+  text-decoration: none;
 }
-
