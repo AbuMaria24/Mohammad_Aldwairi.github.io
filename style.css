@@ -84,4 +84,22 @@ a {
 a:hover {
   text-decoration: underline;
 }
+.resume-button {
+  text-align: center;
+  margin: 20px 0 30px;
+}
+
+.resume-button a {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: #1a73e8;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.resume-button a:hover {
+  background-color: #1558b0;
+}
 
