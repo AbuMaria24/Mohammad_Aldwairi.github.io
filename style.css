@@ -1,4 +1,8 @@
 /* General page styling */
+html {
+  background-color: #f4f6f8;
+}
+
 body {
   font-family: Arial, Helvetica, sans-serif;
   max-width: 900px;
@@ -6,8 +10,9 @@ body {
   padding: 0 20px;
   line-height: 1.6;
   color: #333;
-  background-color: #f4f6f8;   /* NEW background */
+  background-color: #ffffff;
 }
+
 
 
 /* Headings */
